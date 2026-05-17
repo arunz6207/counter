@@ -16,6 +16,7 @@ function App() {
     <>
       <h2>{count}</h2>
       <button onClick={increaseCount}> Click to increase</button>
+      <button onClick={decreaseCount}> Click to decrease</button>
     </>
   )
 }
